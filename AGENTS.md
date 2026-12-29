@@ -9,11 +9,11 @@ Maintain a lightweight, modular and secure application. Preserve existing behavi
 
 ## Technology Stack
 
-- Node.js 20 (current Docker baseline)
+- Node.js 24 LTS (current Docker baseline)
 - JavaScript with CommonJS (`require` and `module.exports`)
-- Discord.js ^14.25.1
-- dotenv ^17.2.3
-- ESLint ^9.39.2 and @eslint/js ^9.39.2
+- Discord.js ^14.29.0
+- dotenv ^18.0.10
+- ESLint ^10.17.0 and @eslint/js ^10.0.1
 - npm and Docker Compose
 - ISC license
 
@@ -111,7 +111,7 @@ The existing `npm test` script is a failing placeholder, not a working test suit
 
 ## Docker and Deployment
 
-The existing deployment uses `node:20-alpine`, `/app`, `npm install --omit=dev`, `npm start`, and the Compose service and container name `discord-bot`. Compose uses `restart: unless-stopped` and `.env` as its environment file.
+The existing deployment uses `node:24-alpine`, `/app`, `npm ci --omit=dev`, `npm start`, and the Compose service and container name `discord-bot`. Compose uses `restart: unless-stopped` and `.env` as its environment file.
 
 ```bash
 docker compose config --quiet
